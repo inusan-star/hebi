@@ -1,0 +1,11 @@
+name: hebi
+channels:
+  - pytorch-nightly
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12.13
+  - cmake=4.3.3
+  - cxx-compiler=1.11.0
+  - ninja=1.13.2
+  - pip

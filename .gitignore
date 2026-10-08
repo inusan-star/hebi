@@ -1,0 +1,9 @@
+# Mypy
+.mypy_cache/
+
+# Python
+*.egg-info/
+__pycache__/
+
+# Runs
+runs/
